@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DolphinBot</string>
+    <string name="accessibility_service_description">تتيح لـ DolphinBot تنفيذ النقر والسحب على الشاشة حسب السكربت الذي تكتبه أنت. لا تقرأ محتوى أي تطبيق. تقدر توقفها بأي وقت من إعدادات إمكانية الوصول.</string>
+    <string name="notification_channel_name">DolphinBot</string>
+    <string name="notification_text">البوت جاهز — استخدم اللوحة العائمة</string>
+    <string name="btn_stop">إيقاف</string>
+</resources>
